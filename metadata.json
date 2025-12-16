@@ -1,0 +1,5 @@
+{
+  "name": "Pixel Face Bird",
+  "description": "A Flappy Bird style game where you can upload your own face to play. Features responsive design, touch controls, and retro aesthetics.",
+  "requestFramePermissions": []
+}
